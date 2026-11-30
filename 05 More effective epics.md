@@ -44,7 +44,6 @@ It is also important to be very clear on what is in scope, versus what is not in
 ##
 
 For additional discussions, material and templates on epics, you can find useful resources here:
-  - [Agile epics: definition, examples, and templates](https://www.atlassian.com/agile/project-management/epics), from [Max Rehkopf](https://www.linkedin.com/in/maxrehkopf)
+  - [Agile epics: definition, examples, and templates](https://www.atlassian.com/agile/project-management/epics), from Max Rehkopf
   - [What is an Agile epic?](https://theproductmanager.com/topics/agile-epic/), from [Kerstin Exner](https://uk.linkedin.com/in/kerstinexner)
-  - Low complexity Agile epic [example](https://theproductmanager.com/wp-content/uploads/2022/05/agile-epic-infographic-1-03-2048x1322.png)
   - High complexity Agile epic [example](https://checkpointech.com/wp-content/uploads/2018/09/jiracore.png)
