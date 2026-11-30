@@ -141,6 +141,6 @@ You can find an official high-level list for Slack automated integrations [here]
 
 ##
 
-If you want to read more about time management recommendations, the Skills for Care organisation has put together a [PDF document](https://www.skillsforcare.org.uk/Documents/Leadership-and-management/Registered-managers/BitesizeResources/Time-management-Practical-ways-to-protect-your-time.pdf) on practical ways to protect your time.
+If you want to read more about time management recommendations, the Skills for Care organisation has put together a [PDF document](https://web.archive.org/web/20220120215304/http://www.skillsforcare.org.uk/Documents/Leadership-and-management/Registered-managers/BitesizeResources/Time-management-Practical-ways-to-protect-your-time.pdf) on practical ways to protect your time.
 
 You can also read this [Forbes article](https://www.forbes.com/sites/forbescoachescouncil/2020/11/18/11-ways-to-own-and-protect-your-time-you-can-implement-this-week/?sh=6bafb6e23a9d) that offers additional advice, to what I have expressed in my above points.
